@@ -149,8 +149,11 @@
       box-shadow: 0 4px 20px rgba(34, 211, 238, 0.1);
     }
 
-    .app-icon {
-      font-size: 32px;
+    .app-icon-img {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      object-fit: contain;
     }
 
     .app-info h3 {
@@ -1382,8 +1385,8 @@
     <h2>My Workstation</h2>
     <div class="app-grid">
       <!-- App 1: War Diary -->
-      <a href="../War diary/index.html" class="app-card">
-        <div class="app-icon">📓</div>
+      <a href="../war-diary/" class="app-card">
+        <img src="images/war-diary-icon.png" alt="War Diary" class="app-icon-img">
         <div class="app-info">
           <h3>War Diary</h3>
           <p>Protocol // Zero to Zero-Day</p>
@@ -1391,8 +1394,8 @@
       </a>
 
       <!-- App 2: BIA-Notes -->
-      <a href="../BIA-Notes/index.html" class="app-card">
-        <div class="app-icon">📚</div>
+      <a href="../BIA-Notes/" class="app-card">
+        <img src="images/bia-notes-icon.png" alt="BIA-Notes" class="app-icon-img">
         <div class="app-info">
           <h3>BIA-Notes</h3>
           <p>Personal Study Base</p>
